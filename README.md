@@ -1,2 +1,2 @@
-# lunar-inlet-lib
-Small utility library (personal)
+# common-utils-messagehander
+Generic interface for message handling capabilities
